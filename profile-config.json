@@ -1,0 +1,449 @@
+{
+  "owner": "zliu18",
+  "exclude": [
+    "zliu18",
+    "rarbg"
+  ],
+  "categories": [
+    "浏览器与自动化",
+    "网络与固件",
+    "家居与个人应用",
+    "游戏与主机",
+    "AI 与开发代理",
+    "学习与参考",
+    "影音与下载",
+    "其他应用与工具",
+    "待分类"
+  ],
+  "repositories": [
+    {
+      "id": 1457449124,
+      "name": "1password",
+      "category": "浏览器与自动化"
+    },
+    {
+      "id": 482416470,
+      "name": "ddshop",
+      "category": "浏览器与自动化"
+    },
+    {
+      "id": 482389645,
+      "name": "dingdong-helper",
+      "category": "浏览器与自动化"
+    },
+    {
+      "id": 326517392,
+      "name": "jd_seckill_back",
+      "category": "浏览器与自动化"
+    },
+    {
+      "id": 328313757,
+      "name": "mtSecKill",
+      "category": "浏览器与自动化"
+    },
+    {
+      "id": 288640602,
+      "name": "stock",
+      "category": "浏览器与自动化"
+    },
+    {
+      "id": 293796046,
+      "name": "Actions-OpenWrt",
+      "category": "网络与固件"
+    },
+    {
+      "id": 840138500,
+      "name": "BPB-Worker-Panel",
+      "category": "网络与固件"
+    },
+    {
+      "id": 1259983258,
+      "name": "edgetunnel",
+      "category": "网络与固件"
+    },
+    {
+      "id": 673119911,
+      "name": "EDtunnel",
+      "category": "网络与固件"
+    },
+    {
+      "id": 293955482,
+      "name": "lede",
+      "category": "网络与固件"
+    },
+    {
+      "id": 233313013,
+      "name": "OpenWrt-CI",
+      "category": "网络与固件"
+    },
+    {
+      "id": 293796920,
+      "name": "openwrt-packages",
+      "category": "网络与固件"
+    },
+    {
+      "id": 1442347998,
+      "name": "proxycrab",
+      "category": "网络与固件"
+    },
+    {
+      "id": 474788167,
+      "name": "redpill-tool-chain",
+      "category": "网络与固件"
+    },
+    {
+      "id": 287877038,
+      "name": "akitchen",
+      "category": "家居与个人应用"
+    },
+    {
+      "id": 1470999676,
+      "name": "growatt-507-fix",
+      "category": "家居与个人应用"
+    },
+    {
+      "id": 1462718659,
+      "name": "ha-ezviz-iot-cn",
+      "category": "家居与个人应用"
+    },
+    {
+      "id": 644136005,
+      "name": "amiitool",
+      "category": "游戏与主机"
+    },
+    {
+      "id": 640872171,
+      "name": "Animal-Crossing-Amiibo",
+      "category": "游戏与主机"
+    },
+    {
+      "id": 1414896547,
+      "name": "AnyPS5",
+      "category": "游戏与主机"
+    },
+    {
+      "id": 638109323,
+      "name": "Atmosphere",
+      "category": "游戏与主机"
+    },
+    {
+      "id": 1446451401,
+      "name": "Eglantine",
+      "category": "游戏与主机"
+    },
+    {
+      "id": 641184974,
+      "name": "joycontrol",
+      "category": "游戏与主机"
+    },
+    {
+      "id": 1047237449,
+      "name": "aice_ps",
+      "category": "AI 与开发代理"
+    },
+    {
+      "id": 1270851805,
+      "name": "anyrouter-check-in",
+      "category": "AI 与开发代理"
+    },
+    {
+      "id": 1459911535,
+      "name": "awesome-free-llm-apis",
+      "category": "AI 与开发代理"
+    },
+    {
+      "id": 1273954094,
+      "name": "cc-haha",
+      "category": "AI 与开发代理"
+    },
+    {
+      "id": 1468105056,
+      "name": "dsh-our-free-model",
+      "category": "AI 与开发代理"
+    },
+    {
+      "id": 1454623663,
+      "name": "dsh-purge",
+      "category": "AI 与开发代理"
+    },
+    {
+      "id": 1454623186,
+      "name": "dsh-workflow-lite",
+      "category": "AI 与开发代理"
+    },
+    {
+      "id": 1462040678,
+      "name": "freellmapi",
+      "category": "AI 与开发代理"
+    },
+    {
+      "id": 1480218307,
+      "name": "hallmark",
+      "category": "AI 与开发代理"
+    },
+    {
+      "id": 1270872516,
+      "name": "OmniRoute",
+      "category": "AI 与开发代理"
+    },
+    {
+      "id": 1414896180,
+      "name": "rea",
+      "category": "AI 与开发代理"
+    },
+    {
+      "id": 1480281363,
+      "name": "Scrapling",
+      "category": "AI 与开发代理"
+    },
+    {
+      "id": 1480218693,
+      "name": "ui-ux-pro-max-skill",
+      "category": "AI 与开发代理"
+    },
+    {
+      "id": 279174167,
+      "name": "awesome-flutter-cn",
+      "category": "学习与参考"
+    },
+    {
+      "id": 835986965,
+      "name": "build-your-own-x",
+      "category": "学习与参考"
+    },
+    {
+      "id": 1048162596,
+      "name": "coding-interview-university",
+      "category": "学习与参考"
+    },
+    {
+      "id": 538746109,
+      "name": "CS-Notes",
+      "category": "学习与参考"
+    },
+    {
+      "id": 1053097049,
+      "name": "everyone-can-use-english",
+      "category": "学习与参考"
+    },
+    {
+      "id": 279174006,
+      "name": "flutter-examples",
+      "category": "学习与参考"
+    },
+    {
+      "id": 279174139,
+      "name": "flutter-osc",
+      "category": "学习与参考"
+    },
+    {
+      "id": 818649516,
+      "name": "GitHub-Chinese-Top-Charts",
+      "category": "学习与参考"
+    },
+    {
+      "id": 275516254,
+      "name": "HanLP",
+      "category": "学习与参考"
+    },
+    {
+      "id": 275515227,
+      "name": "hutool",
+      "category": "学习与参考"
+    },
+    {
+      "id": 468130664,
+      "name": "leetcode",
+      "category": "学习与参考"
+    },
+    {
+      "id": 276818861,
+      "name": "mall-learning",
+      "category": "学习与参考"
+    },
+    {
+      "id": 276818730,
+      "name": "mall",
+      "category": "学习与参考"
+    },
+    {
+      "id": 276817454,
+      "name": "OnJava8",
+      "category": "学习与参考"
+    },
+    {
+      "id": 275515858,
+      "name": "piggymetrics",
+      "category": "学习与参考"
+    },
+    {
+      "id": 807925785,
+      "name": "project-based-learning",
+      "category": "学习与参考"
+    },
+    {
+      "id": 275516460,
+      "name": "Spring-Boot-In-Action",
+      "category": "学习与参考"
+    },
+    {
+      "id": 276516821,
+      "name": "SpringBoot-Labs",
+      "category": "学习与参考"
+    },
+    {
+      "id": 281845428,
+      "name": "SwiftUI-Guide",
+      "category": "学习与参考"
+    },
+    {
+      "id": 624183653,
+      "name": "when-i-using-react",
+      "category": "学习与参考"
+    },
+    {
+      "id": 297226022,
+      "name": "BaiduPanFilesTransfers",
+      "category": "影音与下载"
+    },
+    {
+      "id": 596316227,
+      "name": "BBLL",
+      "category": "影音与下载"
+    },
+    {
+      "id": 1451049007,
+      "name": "bilibili-downloader",
+      "category": "影音与下载"
+    },
+    {
+      "id": 1251793378,
+      "name": "BT",
+      "category": "影音与下载"
+    },
+    {
+      "id": 1300325623,
+      "name": "dv-hls-gateway",
+      "category": "影音与下载"
+    },
+    {
+      "id": 479868212,
+      "name": "embyonekey",
+      "category": "影音与下载"
+    },
+    {
+      "id": 287726671,
+      "name": "filebot-1",
+      "category": "影音与下载"
+    },
+    {
+      "id": 1004695574,
+      "name": "iptv-1",
+      "category": "影音与下载"
+    },
+    {
+      "id": 1301042844,
+      "name": "iptv-m3u-manager",
+      "category": "影音与下载"
+    },
+    {
+      "id": 833880481,
+      "name": "IPTV-Resource",
+      "category": "影音与下载"
+    },
+    {
+      "id": 832481374,
+      "name": "IPTV",
+      "category": "影音与下载"
+    },
+    {
+      "id": 1052025641,
+      "name": "pansou",
+      "category": "影音与下载"
+    },
+    {
+      "id": 831592694,
+      "name": "Release",
+      "category": "影音与下载"
+    },
+    {
+      "id": 1262138454,
+      "name": "SimpleHub",
+      "category": "影音与下载"
+    },
+    {
+      "id": 831147840,
+      "name": "televisionapplication",
+      "category": "影音与下载"
+    },
+    {
+      "id": 1002715047,
+      "name": "TrackersListCollection",
+      "category": "影音与下载"
+    },
+    {
+      "id": 1300324884,
+      "name": "TV-AutoBuild",
+      "category": "影音与下载"
+    },
+    {
+      "id": 811151236,
+      "name": "tvapk",
+      "category": "影音与下载"
+    },
+    {
+      "id": 803042014,
+      "name": "TVBox",
+      "category": "影音与下载"
+    },
+    {
+      "id": 831592781,
+      "name": "tvboxConfig",
+      "category": "影音与下载"
+    },
+    {
+      "id": 175424299,
+      "name": "blueExpress",
+      "category": "其他应用与工具"
+    },
+    {
+      "id": 275515510,
+      "name": "halo",
+      "category": "其他应用与工具"
+    },
+    {
+      "id": 1053059782,
+      "name": "Stirling-PDF",
+      "category": "其他应用与工具"
+    },
+    {
+      "id": 1462025466,
+      "name": "YunX-Desktop",
+      "category": "其他应用与工具"
+    }
+  ],
+  "quick_links": [
+    {
+      "label": "家居集成",
+      "repositories": [
+        "growatt-507-fix",
+        "ha-ezviz-iot-cn"
+      ]
+    },
+    {
+      "label": "AI 与代理工具",
+      "repositories": [
+        "anyrouter-check-in",
+        "rea",
+        "Scrapling"
+      ]
+    },
+    {
+      "label": "固件与构建",
+      "repositories": [
+        "OpenWrt-CI",
+        "Actions-OpenWrt"
+      ]
+    }
+  ]
+}
